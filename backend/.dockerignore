@@ -1,0 +1,31 @@
+# Credenciais e configurações sensíveis
+.env
+*.env
+*.pem
+*.key
+secrets/
+
+# Ambientes virtuais
+.venv/
+venv/
+
+# Arquivos temporários Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Testes e relatórios locais
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Configurações de editores
+.vscode/
+.idea/
+
+# Controle de versão
+.git/
+.gitignore
+
+# Documentação local
+*.log

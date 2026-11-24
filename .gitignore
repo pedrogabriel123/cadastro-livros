@@ -1,0 +1,20 @@
+# Credenciais e configurações locais
+.env
+*.env
+
+# Ambientes virtuais Python
+.venv/
+venv/
+**/.venv/
+**/venv/
+
+# Arquivos temporários Python
+__pycache__/
+*.py[cod]
+
+# Dependências e arquivos gerados
+node_modules/
+dist/
+
+# Configurações locais de editores
+.vscode/

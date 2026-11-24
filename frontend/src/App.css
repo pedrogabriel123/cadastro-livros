@@ -1,0 +1,169 @@
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.pagina {
+  width: min(100% - 32px, 850px);
+  margin: 0 auto;
+  padding: 48px 0;
+}
+
+.cabecalho {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.cabecalho h1 {
+  margin: 0;
+  color: #1e293b;
+  font-size: 2.2rem;
+}
+
+.cabecalho p {
+  margin-top: 8px;
+  color: #64748b;
+}
+
+.painel {
+  margin-bottom: 24px;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgb(15 23 42 / 5%);
+}
+
+.painel h2 {
+  margin-top: 0;
+  margin-bottom: 24px;
+  color: #1e293b;
+  font-size: 1.3rem;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.campo label {
+  color: #334155;
+  font-weight: 600;
+}
+
+.campo input {
+  width: 100%;
+  padding: 12px 14px;
+  color: #1e293b;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font: inherit;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.campo input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgb(37 99 235 / 12%);
+}
+
+button {
+  padding: 12px 18px;
+  color: #ffffff;
+  background: #2563eb;
+  border: none;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.mensagem {
+  margin-bottom: 0;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+.sucesso {
+  color: #166534;
+  background: #dcfce7;
+}
+
+.erro {
+  color: #991b1b;
+  background: #fee2e2;
+}
+
+.lista-livros {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.livro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+.livro h3 {
+  margin: 0 0 6px;
+  color: #1e293b;
+  font-size: 1rem;
+}
+
+.livro p {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.botao-excluir {
+  flex-shrink: 0;
+  background: #dc2626;
+}
+
+.botao-excluir:hover:not(:disabled) {
+  background: #b91c1c;
+}
+
+@media (max-width: 600px) {
+  .pagina {
+    padding: 28px 0;
+  }
+
+  .painel {
+    padding: 20px;
+  }
+
+  .cabecalho h1 {
+    font-size: 1.8rem;
+  }
+
+  .livro {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

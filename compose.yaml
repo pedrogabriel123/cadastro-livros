@@ -1,0 +1,31 @@
+
+services:
+  banco:
+    image: postgres:16-alpine
+    container_name: cadastro-livros-banco
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_DB: livros
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Defina POSTGRES_PASSWORD no arquivo .env}
+
+    volumes:
+      - cadastro-livros-dados:/var/lib/postgresql/data
+
+    networks:
+      - cadastro-livros-rede
+
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d livros"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  cadastro-livros-dados:
+    external: true
+
+networks:
+  cadastro-livros-rede:
+    external: true
